@@ -9,7 +9,9 @@ When completed, this project will:
 This project uses the JavaFX library
 
 The current status of this project is: Very incomplete
+
 The most recent task worked on was: mocked up the basic UI in Screenbuilder
+
 Tasks to work on: 
 * make all non-functioning buttons return a message
 * create a star animation that plays on button click
